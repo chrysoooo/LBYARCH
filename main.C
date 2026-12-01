@@ -1,3 +1,8 @@
+/*
+DADULA, Alliyah Cristine
+PEREZ, Clarise Sofia
+*/
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <math.h>

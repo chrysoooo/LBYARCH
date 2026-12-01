@@ -1,3 +1,6 @@
+; DADULA, Alliyah Cristine
+; PEREZ, Clarise Sofia
+
 default rel
 
 section .data
