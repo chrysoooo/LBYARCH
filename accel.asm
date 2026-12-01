@@ -1,4 +1,3 @@
-%include "io64.inc"
 default rel
 
 section .data
