@@ -1,5 +1,5 @@
-; DADULA, Alliyah Cristine
-; PEREZ, Clarise Sofia
+; DADULA, Alliyah Cristine - S30H
+; PEREZ, Clarise Sofia - S30H
 
 default rel
 
@@ -9,8 +9,8 @@ section .data
     k3600 dd 3600.0
 
 section .text
-global MAIN
-MAIN:
+global compute_accel
+compute_accel:
     movsxd  rcx, ecx             ; int n -> 64-bit
     test    rcx, rcx
     jle     .done

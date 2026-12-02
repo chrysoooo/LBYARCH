@@ -1,6 +1,6 @@
 /*
-DADULA, Alliyah Cristine
-PEREZ, Clarise Sofia
+DADULA, Alliyah Cristine - S30H
+PEREZ, Clarise Sofia - S30H
 */
 
 #include <stdio.h>
